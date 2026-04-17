@@ -15,7 +15,9 @@
 # specific language governing permissions and limitations
 # under the License.
 
-cmake_minimum_required(VERSION 3.19.2)
+# Triggering paths-filter
+cmake_minimum_required(VERSION 3.19.0)
+
 
 project(doris CXX C)
 
